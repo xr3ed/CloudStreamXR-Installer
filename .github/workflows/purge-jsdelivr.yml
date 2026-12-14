@@ -1,0 +1,20 @@
+name: Purge jsDelivr Cache
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Purge jsDelivr cache for update.json and README.md
+        run: |
+          curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/update.json"
+          echo ""
+          curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/README.md"
+          echo ""
