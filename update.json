@@ -1,9 +1,9 @@
 {
-    "versionName":  "1.0.34",
-    "versionCode":  41,
-    "buildTime":  1797533782462,
-    "apkUrl":  "https://github.com/xr3ed/CloudStreamXR-Installer/releases/download/v1.0.34/CloudStreamXR-Installer-v1.0.34.apk",
-    "fileSize":  1087278,
-    "sha256":  "aa68f2acb3f124655f3955e80ad30f76dbb8dfd14e1711e5627ab8fec22f1deb",
-    "changelog":  "Pembaruan resmi CloudStreamXR Installer v1.0.34."
+    "versionName":  "1.0.35",
+    "versionCode":  42,
+    "buildTime":  1797567527161,
+    "apkUrl":  "https://github.com/xr3ed/CloudStreamXR-Installer/releases/download/v1.0.35/CloudStreamXR-Installer-v1.0.35.apk",
+    "fileSize":  3375616,
+    "sha256":  "eb03b327280a48c5cd766de049d9cacf00e1c6498d13edab5297011220893380",
+    "changelog":  "Pembaruan resmi CloudStreamXR Installer v1.0.35."
 }
