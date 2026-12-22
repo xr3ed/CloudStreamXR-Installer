@@ -1,11 +1,11 @@
 # CloudStreamXR Installer
 
-Installer resmi untuk **CloudStreamXR (Stabil)** dan **CloudStreamXR-Beta** di Android TV & HP (Android 6.0+).
+Installer resmi untuk **CloudStreamXR (Stabil)** dan **CloudStreamXR-Beta** di Android TV & HP.
 
 ## Rilis Terbaru
-- **Versi**: v1.0.36 (code 43)
-- **Ukuran**: 3.22 MB
-- **SHA-256**: `57fb1c11678577b6a7a76ef26e77792eaf3133caf3dfce0571fb89d03f7c685e`
-- **Download APK**: [CloudStreamXR-Installer-v1.0.36.apk](https://github.com/xr3ed/CloudStreamXR-Installer/releases/download/v1.0.36/CloudStreamXR-Installer-v1.0.36.apk)
+- **Versi**: v1.0.37 (code 44)
+- **Ukuran**: 1.14 MB
+- **SHA-256**: `c1370586e36a35b4aed6a5f7b647a2ce31fd3f72576cc3935555239462a29fbd`
+- **Download APK**: [CloudStreamXR-Installer-v1.0.37.apk](https://github.com/xr3ed/CloudStreamXR-Installer/releases/download/v1.0.37/CloudStreamXR-Installer-v1.0.37.apk)
 
 > Repositori ini hanya menyimpan file rilis (`README.md`, `update.json`, dan APK di GitHub Releases).
